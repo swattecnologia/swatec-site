@@ -242,3 +242,4 @@ h2.center+.sub{margin-bottom:2.4rem}
 .launch-badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);white-space:nowrap;background:linear-gradient(90deg,#f97316,#ec4899);color:#fff;font-family:Rajdhani,sans-serif;font-weight:700;font-size:.9rem;letter-spacing:.8px;text-transform:uppercase;padding:.35rem 1rem;border-radius:999px;box-shadow:0 8px 24px rgba(236,72,153,.4)}
 .launch-note{color:#fdba74 !important;font-size:.85rem !important;margin-top:.4rem !important}
 .launch-inline{display:block;margin:1.2rem 0 -.6rem;color:#fdba74;font-family:Rajdhani,sans-serif;font-weight:700;letter-spacing:.6px;text-transform:uppercase;font-size:.85rem}
+@media (max-width:620px){.foot .social{justify-content:center}.foot{padding-bottom:96px}}
