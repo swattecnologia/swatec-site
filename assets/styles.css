@@ -275,3 +275,8 @@ h2.center+.sub{margin-bottom:2.4rem}
 .price-card.free.hot{border-color:rgba(34,197,94,.55);box-shadow:0 30px 80px rgba(34,197,94,.14);position:relative}
 .free-badge{background:linear-gradient(90deg,#16a34a,#22c55e)!important;box-shadow:0 8px 24px rgba(34,197,94,.4)!important}
 @media (max-width:980px){.price-card.free{order:0}.price-card.launch{order:2}}
+
+/* vídeo do topo (substitui o monitor + PS5) */
+.hero-video{position:relative;width:100%;max-width:980px;margin:2.2rem auto 0;border-radius:22px;overflow:hidden;border:1px solid rgba(168,85,247,.45);box-shadow:0 30px 90px rgba(168,85,247,.28),0 0 0 1px rgba(255,255,255,.04) inset;background:#08060e;aspect-ratio:16/9}
+.hero-video video{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:600px){.hero-video{border-radius:14px;margin-top:1.4rem}}
